@@ -62,7 +62,7 @@
     "rimraf": "^6.1.4",
     "rollup": "^4.69.1",
     "swiftlint": "^2.0.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.0"
   },
   "peerDependencies": {
     "@capacitor/core": ">=9.0.0"
